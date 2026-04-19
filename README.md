@@ -2,6 +2,15 @@
 
 A research repository for auditing label reliability in function-level software vulnerability datasets using calibrated CodePTMs and permutation-based agreement analysis.
 
+
+# Consistency over Permutations (CoP)
+
+## Graphical Overview
+
+![Graphical Overview](results/figures/cop_workflow.png)
+
+This figure presents the overall CoP-based dataset auditing pipeline, including preprocessing, multi-model training, calibration, permutation consistency analysis, and suspect-sample triage.
+
 ---
 
 ## Overview
