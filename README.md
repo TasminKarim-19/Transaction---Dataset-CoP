@@ -135,6 +135,33 @@ The repository uses the following pretrained code models:
 | MegaVul | CLEANLAB(topK) | 1000 | 13.91 | 99.60 | 0.40 |
 | MegaVul | SingleConf(CodeBERT strong) | 706 | 9.82 | 76.06 | 17.00 |
 
+
+
+
+
+## Installation
+git clone https://github.com/your-username/cop-label-reliability.git
+cd cop-label-reliability
+pip install -r requirements.txt
+
+## Load Models
+
+bash scripts/train_all.sh
+
+## calibration
+bash scripts/calibrate_all.sh
+## Run CoP
+bash scripts/run_cop.sh
+
+## Citation
+@article{karim2026cop,
+  title={Consistency over Permutations (CoP) to Measure Label Reliability in Function-Level Vulnerability Dataset},
+  author={Karim, Tasmin and Akter, Mst. Shapna},
+  journal={IEEE Transactions on Reliability},
+  note={Manuscript under review},
+  year={2026}
+}
+
 ## Repository Structure
 
 ```text
