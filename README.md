@@ -5,14 +5,15 @@ A research repository for auditing label reliability in function-level software 
 
 # Consistency over Permutations (CoP)
 
-## Graphical Overview
+<h2>Graphical Overview</h2>
+<p align="center">
+  <img src="results/figures/graphical_overview.png" alt="Graphical Overview" width="950">
+</p>
 
-## CoP Workflow Figure
-
-![CoP Workflow](https://drive.google.com/uc?export=view&id=15TP7r_GAYgsddL42LOzbJfbwK0ZBUUI3)
-
-This figure presents the overall CoP-based dataset auditing pipeline, including preprocessing, multi-model training, calibration, permutation consistency analysis, and suspect-sample triage.
-
+<h2>Additional Figure</h2>
+<p align="center">
+  <img src="results/figures/figure2.png" alt="Additional Figure" width="950">
+</p>
 ---
 
 ## Overview
@@ -50,7 +51,11 @@ For each sample, CoP performs the following steps:
 This makes CoP useful as a lightweight and scalable dataset auditing framework.
 
 ---
+## CoP Workflow Figure
 
+![CoP Workflow](https://drive.google.com/uc?export=view&id=15TP7r_GAYgsddL42LOzbJfbwK0ZBUUI3)
+
+This figure presents the overall CoP-based dataset auditing pipeline, including preprocessing, multi-model training, calibration, permutation consistency analysis, and suspect-sample triage.
 ## Datasets
 
 The experiments are conducted on four C/C++ vulnerability datasets:
