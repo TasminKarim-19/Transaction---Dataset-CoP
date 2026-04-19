@@ -5,16 +5,7 @@ A research repository for auditing label reliability in function-level software 
 
 # Consistency over Permutations (CoP)
 
-<h2>Graphical Overview</h2>
-<p align="center">
-  <img src="results/figures/graphical_overview.png" alt="Graphical Overview" width="950">
-</p>
-
-<h2>Additional Figure</h2>
-<p align="center">
-  <img src="results/figures/figure2.png" alt="Additional Figure" width="950">
-</p>
----
+![Figure](https://drive.google.com/uc?export=view&id=17NGKGIbpiB8G3u3cE8ep7VYY5e8--Vfl)
 
 ## Overview
 
