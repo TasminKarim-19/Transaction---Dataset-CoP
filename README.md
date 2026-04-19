@@ -7,7 +7,9 @@ A research repository for auditing label reliability in function-level software 
 
 ## Graphical Overview
 
-![Graphical Overview](results/figures/cop_workflow.png)
+## CoP Workflow Figure
+
+![CoP Workflow](https://drive.google.com/uc?export=view&id=15TP7r_GAYgsddL42LOzbJfbwK0ZBUUI3)
 
 This figure presents the overall CoP-based dataset auditing pipeline, including preprocessing, multi-model training, calibration, permutation consistency analysis, and suspect-sample triage.
 
