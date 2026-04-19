@@ -118,6 +118,23 @@ The repository uses the following pretrained code models:
 
 
 
+## Table XIX. Comparison of Different Flagging Methods Across Devign, CVEFixes, Big-Vul, and MegaVul Datasets
+
+| Dataset | Method | Flagged | Flag Rate (%) | Maj4 Mismatch (%) | Uncertain (%) |
+|---|---|---:|---:|---:|---:|
+| Devign | OURS (disputed/tie + strong_ens) | 2121 | 75.56 | 21.59 | 60.68 |
+| Devign | CLEANLAB(topK) | 959 | 34.16 | 42.86 | 35.56 |
+| Devign | SingleConf(CodeBERT strong) | 64 | 2.28 | 60.94 | 34.38 |
+| CVEFixes | OURS (disputed/tie + strong_ens) | 339 | 100.00 | 17.99 | 45.43 |
+| CVEFixes | CLEANLAB(topK) | 115 | 33.92 | 53.04 | 46.96 |
+| CVEFixes | SingleConf(CodeBERT strong) | 0 | 0.00 | 0.00 | 0.00 |
+| Big-Vul | OURS (disputed/tie + strong_ens) | 1113 | 55.65 | 14.91 | 72.78 |
+| Big-Vul | CLEANLAB(topK) | 279 | 13.95 | 53.41 | 40.50 |
+| Big-Vul | SingleConf(CodeBERT strong) | 123 | 6.15 | 41.46 | 43.09 |
+| MegaVul | OURS (disputed/tie + strong_ens) | 3014 | 41.92 | 34.07 | 25.35 |
+| MegaVul | CLEANLAB(topK) | 1000 | 13.91 | 99.60 | 0.40 |
+| MegaVul | SingleConf(CodeBERT strong) | 706 | 9.82 | 76.06 | 17.00 |
+
 ## Repository Structure
 
 ```text
